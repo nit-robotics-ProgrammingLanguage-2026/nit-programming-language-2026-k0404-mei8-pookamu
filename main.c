@@ -5,7 +5,7 @@ int main(void) {
     int x;
     double result;
     scanf("%d",&x);
-    result= x + 100;
+    result= (double)x + 100.0;
     result = 1.0 / result;
     printf("%.15f\n",result);   
     return 0;
